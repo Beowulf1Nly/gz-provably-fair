@@ -11,7 +11,7 @@ Every case opening on the Ground Zero store is decided by a commit-reveal scheme
 Odds file SHA-256 (of the bytes of `odds.json`):
 
 <!-- odds-hash -->
-`6b848b92b28376d19dc0f3f9af15a31293bb8f7e88a0bd5c7c0d81469cc9f9c0`
+`22ce9fbb5f6b9bdae778f106b89959337fcec58eb129e4545da860a005f6f5ee`
 <!-- /odds-hash -->
 
 Every open the server records stores this hash, so you can tell which version of the odds it used. Older versions are in this repo's git history and at `GET /fair/odds/<sha256>` on the API. Changing any odds, item or item order changes the hash.
