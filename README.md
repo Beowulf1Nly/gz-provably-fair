@@ -11,7 +11,7 @@ Every case opening on the Ground Zero store is decided by a commit-reveal scheme
 Odds file SHA-256 (of the bytes of `odds.json`):
 
 <!-- odds-hash -->
-`288fc5128fe3d42ff93b85847b5666fcffb6a26e24b1af2101ced914062fbb17`
+`7ae4eb9ecf5b7271bfdc50c23118e691dff6d911f10447730323de74ceadd9f6`
 <!-- /odds-hash -->
 
 Every open the server records stores this hash, so you can tell which version of the odds it used. Older versions are in this repo's git history and at `GET /fair/odds/<sha256>` on the API. Changing any odds, item or item order changes the hash.
@@ -19,7 +19,7 @@ Every open the server records stores this hash, so you can tell which version of
 <!-- odds-table -->
 | Case | Items | Legendary | Epic | Rare | Common |
 |---|---:|---:|---:|---:|---:|
-| Aftershock Case (`aftershock`) | 83 | 10.067 % | 24.736 % | 65.197 % | 0.000 % |
+| Aftershock Case (`aftershock`) | 101 | 10.067 % | 24.736 % | 65.197 % | 0.000 % |
 | Inferno Case (`proto3`) | 176 | 10.067 % | 24.736 % | 35.550 % | 29.647 % |
 | Black Site Case (`elite`) | 90 | 9.067 % | 33.447 % | 57.486 % | 0.000 % |
 | Marksman Case (`marksman`) | 62 | 3.467 % | 15.242 % | 30.484 % | 50.807 % |
